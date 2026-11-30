@@ -1,6 +1,112 @@
 {
   "lessons": [
     {
+      "date": "2026-11-30",
+      "title": "Day 49 · Daily vocabulary",
+      "words": [
+        {
+          "word": "die Vereinbarung",
+          "meaning": "agreement; arrangement",
+          "type": "noun",
+          "grammar": "Plural: Vereinbarungen",
+          "example_de": "Wir haben eine Vereinbarung getroffen.",
+          "example_en": "We made an agreement.",
+          "usage": "",
+          "level": "A2–B1"
+        },
+        {
+          "word": "vereinbaren",
+          "meaning": "to arrange; agree",
+          "type": "verb",
+          "grammar": "",
+          "example_de": "Können wir einen Termin vereinbaren?",
+          "example_en": "Can we arrange an appointment?",
+          "usage": "",
+          "level": "A2–B1"
+        },
+        {
+          "word": "die Gelegenheit",
+          "meaning": "opportunity",
+          "type": "noun",
+          "grammar": "Plural: Gelegenheiten",
+          "example_de": "Das ist eine gute Gelegenheit, Deutsch zu üben.",
+          "example_en": "This is a good opportunity to practise German.",
+          "usage": "",
+          "level": "A2–B1"
+        },
+        {
+          "word": "sich bewerben um",
+          "meaning": "to apply for",
+          "type": "verb",
+          "grammar": "",
+          "example_de": "Sie bewirbt sich um eine neue Stelle.",
+          "example_en": "She is applying for a new position.",
+          "usage": "um + Akkusativ",
+          "level": "A2–B1"
+        },
+        {
+          "word": "die Bewerbung",
+          "meaning": "application",
+          "type": "noun",
+          "grammar": "Plural: Bewerbungen",
+          "example_de": "Ich habe meine Bewerbung abgeschickt.",
+          "example_en": "I sent my application.",
+          "usage": "",
+          "level": "A2–B1"
+        },
+        {
+          "word": "die Fähigkeit",
+          "meaning": "ability; skill",
+          "type": "noun",
+          "grammar": "Plural: Fähigkeiten",
+          "example_de": "Kommunikation ist eine wichtige Fähigkeit.",
+          "example_en": "Communication is an important skill.",
+          "usage": "",
+          "level": "A2–B1"
+        },
+        {
+          "word": "die Herausforderung",
+          "meaning": "challenge",
+          "type": "noun",
+          "grammar": "Plural: Herausforderungen",
+          "example_de": "Die neue Aufgabe ist eine Herausforderung.",
+          "example_en": "The new task is a challenge.",
+          "usage": "",
+          "level": "A2–B1"
+        },
+        {
+          "word": "bewältigen",
+          "meaning": "to manage; overcome",
+          "type": "verb",
+          "grammar": "",
+          "example_de": "Wir können diese Situation gemeinsam bewältigen.",
+          "example_en": "We can manage this situation together.",
+          "usage": "",
+          "level": "A2–B1"
+        },
+        {
+          "word": "die Rückmeldung",
+          "meaning": "feedback; response",
+          "type": "noun",
+          "grammar": "Plural: Rückmeldungen",
+          "example_de": "Danke für deine schnelle Rückmeldung.",
+          "example_en": "Thanks for your quick response.",
+          "usage": "",
+          "level": "A2–B1"
+        },
+        {
+          "word": "Rücksicht nehmen auf",
+          "meaning": "to be considerate of",
+          "type": "expression",
+          "grammar": "",
+          "example_de": "Bitte nimm Rücksicht auf die Nachbarn.",
+          "example_en": "Please be considerate of the neighbours.",
+          "usage": "auf + Akkusativ",
+          "level": "A2–B1"
+        }
+      ]
+    },
+    {
       "date": "2026-11-29",
       "title": "Day 48 · Daily vocabulary",
       "words": [
