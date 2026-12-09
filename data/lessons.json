@@ -1,6 +1,112 @@
 {
   "lessons": [
     {
+      "date": "2026-12-09",
+      "title": "Day 58 · Daily vocabulary",
+      "words": [
+        {
+          "word": "inzwischen",
+          "meaning": "meanwhile; by now",
+          "type": "adverb",
+          "grammar": "",
+          "example_de": "Inzwischen spreche ich etwas besser Deutsch.",
+          "example_en": "By now, I speak German a little better.",
+          "usage": "",
+          "level": "A2–B1"
+        },
+        {
+          "word": "bisher",
+          "meaning": "so far; until now",
+          "type": "adverb",
+          "grammar": "",
+          "example_de": "Bisher hat alles gut funktioniert.",
+          "example_en": "So far, everything has worked well.",
+          "usage": "",
+          "level": "A2–B1"
+        },
+        {
+          "word": "die Entwicklung",
+          "meaning": "development",
+          "type": "noun",
+          "grammar": "Plural: Entwicklungen",
+          "example_de": "Die Entwicklung geht in die richtige Richtung.",
+          "example_en": "The development is going in the right direction.",
+          "usage": "",
+          "level": "A2–B1"
+        },
+        {
+          "word": "sich entwickeln",
+          "meaning": "to develop",
+          "type": "verb",
+          "grammar": "",
+          "example_de": "Mein Deutsch entwickelt sich langsam weiter.",
+          "example_en": "My German is gradually improving.",
+          "usage": "",
+          "level": "A2–B1"
+        },
+        {
+          "word": "die Verbesserung",
+          "meaning": "improvement",
+          "type": "noun",
+          "grammar": "Plural: Verbesserungen",
+          "example_de": "Ich sehe eine deutliche Verbesserung.",
+          "example_en": "I see a clear improvement.",
+          "usage": "",
+          "level": "A2–B1"
+        },
+        {
+          "word": "verbessern",
+          "meaning": "to improve",
+          "type": "verb",
+          "grammar": "",
+          "example_de": "Ich möchte meine Aussprache verbessern.",
+          "example_en": "I want to improve my pronunciation.",
+          "usage": "",
+          "level": "A2–B1"
+        },
+        {
+          "word": "der Fortschritt",
+          "meaning": "progress",
+          "type": "noun",
+          "grammar": "Plural: Fortschritte",
+          "example_de": "Du machst große Fortschritte.",
+          "example_en": "You're making great progress.",
+          "usage": "",
+          "level": "A2–B1"
+        },
+        {
+          "word": "die Kenntnis",
+          "meaning": "knowledge; skill",
+          "type": "noun",
+          "grammar": "Plural: Kenntnisse",
+          "example_de": "Gute Englischkenntnisse sind hilfreich.",
+          "example_en": "Good English skills are helpful.",
+          "usage": "Often plural for language skills",
+          "level": "A2–B1"
+        },
+        {
+          "word": "sich konzentrieren auf",
+          "meaning": "to concentrate on",
+          "type": "verb",
+          "grammar": "",
+          "example_de": "Ich konzentriere mich auf die Aufgabe.",
+          "example_en": "I am concentrating on the task.",
+          "usage": "auf + Akkusativ",
+          "level": "A2–B1"
+        },
+        {
+          "word": "die Ablenkung",
+          "meaning": "distraction",
+          "type": "noun",
+          "grammar": "Plural: Ablenkungen",
+          "example_de": "Mein Handy ist oft eine Ablenkung.",
+          "example_en": "My phone is often a distraction.",
+          "usage": "",
+          "level": "A2–B1"
+        }
+      ]
+    },
+    {
       "date": "2026-12-08",
       "title": "Day 57 · Daily vocabulary",
       "words": [
